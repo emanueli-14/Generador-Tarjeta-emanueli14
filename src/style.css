@@ -1,5 +1,37 @@
 @import "bootstrap/dist/css/bootstrap.min.css";
 
 body{
-    background: white;
+    background: green;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
 }
+.card{
+    background-color: black;
+    width: 450px;
+    height: 650px;
+    border: 2px solid white;
+    border-radius:25px ;
+    margin-top:20px ;
+
+
+}
+.spade{
+    color: white;
+    font-size: 100px;
+    display: flex;
+    align-items: left;
+    justify-content: left;
+    margin-left: 30px;
+}
+
+.number{
+    color: white;
+    font-size: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 85px;
+}
+
